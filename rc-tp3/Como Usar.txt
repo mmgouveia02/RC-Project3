@@ -1,0 +1,13 @@
+Como Usar:
+
+cmd as admin:
+cd C:\Users\HP\Desktop\Uni\rc2425\RC-Proj3\rc-tp3
+
+python Server.py 5000
+
+
+outra cmd as admin:
+cd C:\Users\HP\Desktop\Uni\rc2425\RC-Proj3\rc-tp3
+
+python Client.py localhost 5000 6000 movie.mjpeg
+
